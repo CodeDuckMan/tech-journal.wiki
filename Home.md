@@ -1,6 +1,6 @@
 # Jesse's Tech Journal
 ## Course Journals
-'[[NET-150-05]]
+* [[NET-150-05]]
 
 
 ***
