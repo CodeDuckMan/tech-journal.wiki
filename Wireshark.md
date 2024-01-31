@@ -1,0 +1,2 @@
+### Overview
+Wireshark is a program that allows people to record all of the information coming and going from a computer at any given time. This data can also be saved into a file and stored for later use.
