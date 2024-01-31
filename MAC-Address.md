@@ -1,10 +1,3 @@
-Every computer needs to have a unique identifier.
-MAC address is a total of 48 bits
-MAC address provides a layer 2 addressing
-MAC - thumb print
-MAC is for talking on a local connection
+### Overview
 
-IP address
-32 bit
-4 groups of 8 translated 100000001101010100001001011011100 -> 129.170.18.220
-Organizations are assigned their IP address for own organization
+Every computer needs to have a unique identifier, something akin to a thumb print. a MAC address is 48 bits in length and provides a layer 2 addressing. It is commonly used for talking on a local connection.
