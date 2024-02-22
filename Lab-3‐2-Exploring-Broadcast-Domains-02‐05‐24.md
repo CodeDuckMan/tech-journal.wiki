@@ -2,7 +2,7 @@ Lab 3-1
 
 01/22/24
 ### Summary
-This lab focuses on the importance of ARP and layer 2 broadcasts. It focuses on showing the limitations of layer 2 LANs, the need for routing to connect LANs, and the impact on layer 2 headers (the MAC Address) as packets cross from one LAN to another.
+This lab focuses on the importance of ARP and layer 2 broadcasts of the [[OSI Model]]. It focuses on showing the limitations of layer 2 LANs, the need for routing to connect LANs, and the impact on layer 2 headers (the [[MAC Address]]) as packets cross from one LAN to another.
 
 ### Commands
 * [[ping]]
