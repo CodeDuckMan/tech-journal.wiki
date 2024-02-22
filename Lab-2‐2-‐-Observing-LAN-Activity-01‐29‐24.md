@@ -12,4 +12,4 @@ This lab focused on understanding the [[MAC address]] of computers on a network.
 In this lab we used Wireshark to view a more detailed recording of the route that data needs to go through to get from one system to another across the web. We were also able to see the the [[IP address]] and the [[MAC address]] of the computers in question.
 
 ### Problems
-No notable problems.
+No noteworthy problems.
