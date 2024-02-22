@@ -10,4 +10,4 @@ This lab focused on using [[Packet Tracer]] to set up a network. The goal of thi
 In this lab, we used Copper Straight-Through cable to connect PC0, PC1, and PC2 to Switch1, as well as PC3, PC4, and PC5 to Switch2. The switches needed to be connected with Copper Cross-Over
 
 #### Problems
-No notable Problems
+No noteworthy problems.
