@@ -10,3 +10,4 @@ This lab focused on using a [[Virtual Machine]] to test simple connectivity by u
 * [[nslookup]]
 ### Notes
 #### Problems
+Within this test, I was unable to complete the assignment in class due to a slow initialization of the [[Virtual Machine]]. I finished on my home PC. 
