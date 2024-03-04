@@ -15,3 +15,10 @@ IP 10.24.36.2 /23
 255.255.255.252 has /30 - network with only space for 2 devices, perfect for connecting routers
 
 network.subnet.host
+
+
+3/4/24
+
+Mid term review notes
+
+the exam will ask to use the console and use packet tracer
