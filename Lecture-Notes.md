@@ -22,3 +22,9 @@ network.subnet.host
 Mid term review notes
 
 the exam will ask to use the console and use packet tracer
+
+layer 5 is session
+
+remember to go over layer notes
+
+The OUI of a mac address is the first six numbers when looking at hexadecimal
