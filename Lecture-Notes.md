@@ -57,4 +57,40 @@ given an address like 129.170.34.0 /23
 
 To translate from one ip to another it is Network Address Translation 
 
-Last question will be giving a scenerio
+Last question will be giving a scenario
+
+3/18/24
+
+Routers
+
+Routers transfer packets between networks
+
+No routers would be like having no post offices
+
+networks between routers need to have their own subnetwork
+
+routers only know about the directly connected systems
+
+when they get a ping that the router doesn't know about, it tells the asking system that it doesn't know anything about the destination
+
+computers cannot ping systems on a different router
+
+Routing is layer three
+
+to tell a router that new networks exists, router 2 needs to tell router 1 that router 2 has holds those new networks - it tells router 1, send pings to network 4 and 5 to router 2
+
+routing tables needs
+* Network address
+* Subnet mask
+* Next hop - IP address of a neighboring router it can send the packet to (Where do I send it next)
+* The interface - which port is it on
+* (not needed) Hops 
+backbone switch is meant for routers - usually uses fiber optic
+
+Static route - any packets for net 3 and 4, send over net 5
+
+routing table at least needs to know about each network
+
+
+
+
