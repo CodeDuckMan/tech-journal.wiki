@@ -122,3 +122,22 @@ Command modes have different "levels" of command
 * Interface Config Mode - Router(config-if)#
 
 Cisco IOS can autofill if there is no other similar commands that share the beginning letters
+
+USEFUL TIPS
+
+Up arrow Displays the last entered commands
+
+? will show all of the options that can be typed at the current command
+
+TAB will autocomplete
+
+while in config mode, to run a privileged mode command write 'do' in front of the command
+
+if one makes a mistake, to get something out of a config file they need to write 'no' (thing)
+
+* for example while in interface config mode, write "no ip address 10.10.10.10 255.255.255.255"
+
+ip route 192.168.10.0 255.255.255.0 10.10.10.2
+If I see a route for 192.168.10.0, send it to 10.10.10.2
+
+do show ip route
