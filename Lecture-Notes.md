@@ -1,4 +1,4 @@
-2/26/24
+# 2/26/24
 
 IPs cannot be all 0s or all 1s
 all 0s is the network itself
@@ -17,7 +17,7 @@ IP 10.24.36.2 /23
 network.subnet.host
 
 
-3/4/24
+# 3/4/24
 
 Mid term review notes
 
@@ -59,7 +59,7 @@ To translate from one ip to another it is Network Address Translation
 
 Last question will be giving a scenario
 
-3/18/24
+# 3/18/24
 
 Routers
 
@@ -91,6 +91,34 @@ Static route - any packets for net 3 and 4, send over net 5
 
 routing table at least needs to know about each network
 
+# 3/21/24
 
+Cisco IOS
 
+Cisco Internetworking Operating System
 
+not Apple
+
+Now used in most Cisco Switches and Routers
+
+Some Cisco security appliances use a Linux-derived OS
+
+CIOS config is basically a big text file
+
+entering a config command is just editing that file
+
+there are two versions of the file
+
+* Startup-config - last version that was saved
+* Running-config - current version running in memory
+
+REMEMBER TO COPY RUN START
+
+Command modes have different "levels" of command
+
+* User EXEC Mode - Router> - Basic monitoring and status commands
+* Privileged EXEC Mode - Router# - Administrative Access
+* Global Config Mode - Router(config)# - Device-wide config settings
+* Interface Config Mode - Router(config-if)#
+
+Cisco IOS can autofill if there is no other similar commands that share the beginning letters
