@@ -1,0 +1,2 @@
+### Overview
+A [[Static Route]] is a method for routers to talk to each other on a network. Though adding networks, their submask, and the next hop, a router can figure out where to send any packet that is being sent to that particular subnetwork
