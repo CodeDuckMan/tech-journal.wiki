@@ -1,4 +1,4 @@
-# Jesse's Tech Journal
+# Jesse Thomsen's Tech Journal
 ## Course Journals
 * [[NET-150-05]]
 
