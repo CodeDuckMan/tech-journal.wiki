@@ -141,3 +141,5 @@ ip route 192.168.10.0 255.255.255.0 10.10.10.2
 If I see a route for 192.168.10.0, send it to 10.10.10.2
 
 do show ip route
+
+### 4/1/24
