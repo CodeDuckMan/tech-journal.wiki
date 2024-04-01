@@ -142,4 +142,38 @@ If I see a route for 192.168.10.0, send it to 10.10.10.2
 
 do show ip route
 
-### 4/1/24
+# 4/1/24
+
+Physically setting up a network vs virtually
+
+VLANs - Virtual Local Area Networks
+
+building with 3 stories
+
+workers from teams are spread out from floor to floor
+
+for security, they need to have their own subnet
+
+traditional switches are on the same layer 2 network (same broadcast domain)
+
+We make a switch be turned into 3 virtual switches
+
+a VLAN is a group of one or more devices act 
+
+virtualization works across switches
+
+each switch is divided into three VLANs that span across switches
+
+broadcast domains are **NOT** limited to a single piece of hardware
+
+broadcast domains _are_ limited by router
+
+switches are often configured for VLAN
+
+A cord that connects two switches to each other is called a trunk cable.
+
+trunk cords allow us to specify what VLANs to include when talking between switches.
+
+traffic **CANNOT** travel between VLANs unless there is a router connecting them
+
+Trunk ports tag the packets with the VLAN id
