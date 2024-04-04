@@ -189,5 +189,13 @@ setting up the first floor switch
     - switchport mode access
     - switchport access vlan 20
  - add trunk port
-    - switchport addtrunk
+    - switchport trunk encapulation type dotiq
+    - switchport mode trunk
  - save to the startup config
+
+by using subinterfaces we can use one trunk line to connect our three networks to a router
+
+
+ - interface fasteather 0/0.20
+ - encapsulation dotiq 20
+ - ip address 192.168.20.1
