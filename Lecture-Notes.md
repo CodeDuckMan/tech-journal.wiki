@@ -177,3 +177,17 @@ trunk cords allow us to specify what VLANs to include when talking between switc
 traffic **CANNOT** travel between VLANs unless there is a router connecting them
 
 Trunk ports tag the packets with the VLAN id
+
+4/4/24
+
+In class today, we are building the Packet Tracer lab 11-1 in physical form  
+
+setting up the first floor switch
+ - go into VLAN config and add engeneering, marketing and accounting
+ - designate ports to the VLANS
+    - interface range Gigabit 2/0/6-10
+    - switchport mode access
+    - switchport access vlan 20
+ - add trunk port
+    - switchport addtrunk
+ - save to the startup config
