@@ -266,3 +266,5 @@ Thin AP - Controller Based
 Cluster - AP connect to  each other over the network
 
 controller less
+
+Dynamic Host Configuration Protocol
