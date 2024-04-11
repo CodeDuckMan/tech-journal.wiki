@@ -199,3 +199,70 @@ by using subinterfaces we can use one trunk line to connect our three networks t
  - interface fasteather 0/0.20
  - encapsulation dotiq 20
  - ip address 192.168.20.1
+
+4/11/24
+Wireless Networking
+
+A typical computer network uses twisted pair and fiber optic cable to interconnect the LANs. Another media competing for use in higher data-rate LANs is wireless, based on the IEEE 802.11 wireless standared
+
+advantage of wireless
+* increased mobility
+* easier expansion
+* instillation speed and simplicity
+* cost effective
+
+Historically, it is slower
+possible security risk
+
+IEEE 802.11 is the standard that defines how the 0s and 1s goes through the air along with layer 2 collision processing
+There are for common physical layer technologies used in 802.11
+* DSS - Direct Sequence Spread Spectrum
+    * 802.11 b
+* FHSS - Frequency Hopping spread spectrum
+* OFDM - Orthogonal Frequency Division Multiplexing
+    * 802.11a/g/n
+* Infrared
+
+standards differentiators are like cars - different proposes 
+
+there are new naming connections where 802.11 n -> Wi-Fi 4 802.11 ax -> WI-FI 6
+
+How does a wireless access point establish 
+ * authentication 
+ * association 
+ * Data delivery
+
+Access Point is the transceiver that connects the wireless network and connects it to the wired connection
+
+SSID - WI-FI name - Service Set Identifier
+ * ssids used to identify what wireless data is allowed on a network
+
+SSID are like VLANs for Wireless LANS 
+
+Wifi channels operate at the 2.4 GHz frequency of spectrum
+
+although there are 11 channels, due to interference we only really use 1, 6, and 11.
+
+5 GHz goes from 5170 MHz to 5815 MHz 
+
+you can adjust the power of access points to change the size of the accessible area
+
+WI-FI security - Wi-Fi Protected Access (WPA2)
+ * Provide Authentication
+ * Encryption
+
+Any amount of password is encryption
+
+WPA2 Authentication:
+
+Pre-Shared Key (PSK): Password set for the SSID - Café style
+
+Enterprise: Integrated with an organization directory
+
+Fat AP - direct control 
+
+Thin AP - Controller Based
+
+Cluster - AP connect to  each other over the network
+
+controller less
