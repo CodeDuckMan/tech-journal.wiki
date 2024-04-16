@@ -268,3 +268,20 @@ Cluster - AP connect to  each other over the network
 controller less
 
 Dynamic Host Configuration Protocol
+
+4/15/24
+
+DHCP automatically gives an IP address to a connecting device
+
+1. device attempts to find a DHCP server
+2. Server offers an IP to the client
+3. The client asks if it can use that IP
+4. As long as the IP has not been talked that it is taken by another device, the server assigns it to the client
+
+DHCP IP addresses are given out for a specific number of days which can be renewed
+
+DHCP keeps track of what IPs are in use
+
+VLANS are layer
+
+ 
