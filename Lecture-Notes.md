@@ -299,17 +299,17 @@ stages
 In those situations it is important to stop, tell the others to stop yelling and let me fix this, take a notepad, write down what is happening and how I might get through the process to get to the answer.
 
 
-Top down approach - start at the highest OSI layer and go down from there - can it connect to other pages on the server
+**Top down approach** - start at the highest OSI layer and go down from there - can it connect to other pages on the server
 
-Bottom up approach - start at the bottom of the OSI layer and go up from there - cable good? can I ping the router? can I connect to the proper port?
+**Bottom up approach** - start at the bottom of the OSI layer and go up from there - cable good? can I ping the router? can I connect to the proper port?
 
-Divide and Conquer - can the web server ping the router, can the client ping the router
+**Divide and Conquer** - can the web server ping the router, can the client ping the router
 
-Follow the Path - a variation on D&C, can I ping router 1, router 2, router 3, 
+**Follow the Path** - a variation on D&C, can I ping router 1, router 2, router 3, 
 
-Spot the Differences - look at the configs of software, hardware, etc. - compare working system configurations with the not working one
+**Spot the Differences** - look at the configs of software, hardware, etc. - compare working system configurations with the not working one
 
-Move the problem approach - swap components and observe, does the problem stay or move? - try a different cable, port, connecter, connecting to server through a different ISP
+**Move the problem approach** - swap components and observe, does the problem stay or move? - try a different cable, port, connecter, connecting to server through a different ISP
 
 NO ONE APPROACH WILL WORK IN EVERY SITUATION
 
