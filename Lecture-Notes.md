@@ -314,3 +314,58 @@ In those situations it is important to stop, tell the others to stop yelling and
 NO ONE APPROACH WILL WORK IN EVERY SITUATION
 
 if you state it doesn't work, YOU WILL BE TOLD what have you done to troubleshoot it
+
+4/25/24
+
+Network Defense and Intrusion Prevention
+
+Three phases of a cyber attack
+
+ 1. Research / recon - what are the ips, networks, who does what, who is on the network, what services are on the network, etc
+
+ 2. Identify vulnerabilities - authentication that's password only, third-parties used to host, physical access  
+
+ 3. exploit vulnerabilities - not always necessary when threatening, should be done when pointing out risks
+
+ 4. hide tracks / share work
+
+penetration tests are now required by law 
+
+Now thinking from a network perspective
+
+ 1. Recon - using simple methods we can
+    * look at ICANN domain regestrations using tools such as https://net.educause.edu/whois.htm?cra=1
+    * Open Source Intelligence {OSIN} 
+    * IANA 
+    * Access Control, Firewalls, Intrusion Detection, Intrusion Prevention
+    * Network Defense techniques - use routers and
+    * If you want an invulnerable network, use only wired without connecting to the internet
+    * Border Router - create rules to control which networks can communicate
+    * drop private addresses and incoming local networks - if they are local then they cannot be incoming from outside the network
+    * using private addresses can have be beneficial due to how the router translates the outgoing ips
+    * Establish outbound rules
+
+Basic firewalls are a Layer 4 Firewall - using ports and ips
+
+Newer firewalls are Layer 7 and do full packet assessment
+ * IDS - Intrusion Detection System - Monitor network traffic for patters that look like a cyber attack, generate alerts
+ * IPS - Intrusion Prevention System - IDS + Layer 7 Firewall
+
+Signature-based IPS - 
+Reputation-based IPS - maintains a list of bad ips and domain names
+Anomaly-based IPS - Inspects "traffic flows" - can detect anomalous activity - STELTH WATCH pelo alto 
+
+D-DOS methods
+
+ * Resource Exhaustion
+ * Bandwidth Exhaustion
+
+ * Spoofing attacks - if you spoof the source of a packet
+ * Amplification - asking a small question that generates a large answer
+
+NTP - Network time protocol - used to check into the networks atomic clock
+
+AMP Attack Prevention
+ - cloud fare and other companies are doing D-DOS upstream
+
+network adapters read the MAC addresses of inbound packets
